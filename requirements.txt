@@ -1,0 +1,10 @@
+langchain 
+langchain-groq
+python-dotenv
+langchain-core
+pypdf
+langchain-community
+langchain-text-splitters
+faiss-cpu
+sentence-transformers
+rank-bm25
